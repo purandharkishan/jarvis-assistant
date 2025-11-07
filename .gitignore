@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+
+# Logs and data
+action_log.jsonl
+*.db
+*.sqlite
+
+# Model caches
+.whisper/
+cache/
+models/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log

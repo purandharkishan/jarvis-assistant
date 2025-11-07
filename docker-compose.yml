@@ -1,0 +1,15 @@
+version: "3.8"
+services:
+  jarvis:
+    build: .
+    container_name: jarvis
+    restart: unless-stopped
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+      OPENWEATHER_API_KEY: ${OPENWEATHER_API_KEY}
+      HA_URL: ${HA_URL}
+      HA_TOKEN: ${HA_TOKEN}
+    volumes:
+      - ./data:/app/data
+    ports:
+      - "8000:8000"
